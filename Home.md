@@ -28,6 +28,15 @@
 
 [15. Hoisting u JS-u](15.-Hoisting-u-JS-u)
 
+[16. Lambda funkcije](16.-Lambda-funkcije)
+
+[17. Closure](17.-Closure)
+
+[18. IIFE](18.-IIFE)
+
+[19. JS nizovi i funkcije za njihovu obradu](19.-JS-nizovi-i-funkcije-za-njihovu-obradu)
+
+[20. JS prototipi](20.-JS-prototipi)
 
 
 
