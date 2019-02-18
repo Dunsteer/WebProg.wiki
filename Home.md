@@ -38,5 +38,58 @@
 
 [20. JS prototipi](20.-JS-prototipi)
 
+[21. Konstruktori preko IIFE-a](21.-Konstruktori-preko-IIFE-a)
 
+[22. JS ES5 klase](22.-JS-ES5-klase)
 
+[23. ES6 klase](23.-ES6-klase)
+
+[24. ES6 nasleđivanje](24.-ES6-nasleđivanje)
+
+[25. Typescript, osnove](25.-TypeScript,-osnove)
+
+[26. Typescript klase i nasleđivanje](26.-TypeScript-klase-i-nasleđivanje)
+
+[27. Typescript, šabloni](27.-Typescript,-šabloni)
+
+[28. DOM definicija i najčešća funkcija API-ja](28.-DOM-definicija-i-najčešća-funkcija-API-ja)
+
+[29. XML tehnologije](29.-XML-tehnologije)
+
+[30. XML namespace](30.-XML-namespace)
+
+[31. XML Schema](31.-XML-Schema)
+
+[32. XPath](32.-XPath)
+
+[33. XML vs HTML](33.-XML-vs-HTML)
+
+[34. XSL](34.-XSL)
+
+[35. JSON](35.-JSON)
+
+[36. JSON vs XML](36.-JSON-vs-XML)
+
+[37. AJAX](37.-AJAX)
+
+[38. PHP opšte](38.-PHP-opšte)
+
+[39. PHP superglobalne promenljive](39.-PHP-superglobalne-promenljive)
+
+[40. Prenos podataka sa klijenta na server](40.-Prenos-podataka-sa-klijenta-na-server)
+
+[41. PHP klase i objekti](41.-PHP-klase-i-objekti)
+
+[42. PHP nasleđivanje](42.-PHP-nasleđivanje)
+
+[43. ORM alati](43.-ORM-alati)
+
+[44. Web servisi](44.-Web-servisi)
+
+[45. SOAP servisi](45.-SOAP-servisi)
+
+[46. RPC](46.-RPC)
+
+[47. RESTful servisi](47.-RESTful-servisi)
+
+[48. SPA aplikacije](48.-SPA-aplikacije)
