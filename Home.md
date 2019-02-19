@@ -24,7 +24,7 @@
 
 [13. JS funkcije](13.-JS-funkcije)
 
-[14. JS razlika izmedju deklaracije i izraza fje (FE)](14.-JS-razlika-izmedju-deklaracije-i-izraza-fje-(FE))
+[14. JS razlika izmedju deklaracije i izraza funkcije (FE)](14.-JS-razlika-izmedju-deklaracije-i-izraza-funkcije-(FE))
 
 [15. Hoisting u JS-u](15.-Hoisting-u-JS-u)
 
