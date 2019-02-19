@@ -20,7 +20,7 @@
 
 [11. Responsive dizajn](11.-Responsive-dizajn)
 
-[12. Javascript (JS), opste](12.-Javascript-(JS),-opste)
+[12. Javascript (JS), opšte](12.-Javascript-(JS),-opšte)
 
 [13. JS funkcije](13.-JS-funkcije)
 
