@@ -1,5 +1,3 @@
-# 41. PHP klase i objekti
-
 Koristi se ključna reč class, nakon nje sledi ime klase. Telo klase se nalazi imeđu para vitičastih zagrada.
 
 ```php 
